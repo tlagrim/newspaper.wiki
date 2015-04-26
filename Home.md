@@ -11,4 +11,5 @@ Things todo for production
 * Determine how we are going to host it
 * Increase permission complexity (i.e only allow the author of an article and the respective editors to edit the article, and others)
 * add pages that we may have missed 
+* move the Database to MySQL or PostGRE
 
